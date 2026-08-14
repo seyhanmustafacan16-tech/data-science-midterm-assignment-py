@@ -28,5 +28,6 @@ This repository contains a comprehensive data cleaning and Exploratory Data Anal
 * **NumPy** (Numerical computing)
 * **Matplotlib & Seaborn** (Data visualization)
 
-## 🚀 How to View
-Since GitHub natively renders Jupyter Notebooks, you can simply click on the `.ipynb` file above to view the code, graphical outputs, and analytical comments directly in your browser.
+## 🚀 How to View & Run
+**View Online:** Since GitHub natively renders Jupyter Notebooks, you can simply click on the `.ipynb` file above to view the code, graphical outputs, and analytical comments directly in your browser.
+**Run in Google Colab:** You can also open the `.ipynb` file directly in Google Colab, include the dataset (`e_ticaret_veri_seti.csv`) into the Colab environment, and execute or modify the code interactively.
